@@ -1,0 +1,52 @@
+# Java
+*.class
+*.jar
+target/
+build/
+.gradle/
+
+# Linguagem C
+*.o
+*.out
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+node_modules/
+dist/
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Configurações e credenciais
+.env
+.env.*
+*.pem
+*.key
+
+# Maquinas virtuais
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.ova
+*.iso
+Snapshots/
+
+# Arquivos temporarios
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Material reservado ao professor
+professor/
+avaliacoes/
