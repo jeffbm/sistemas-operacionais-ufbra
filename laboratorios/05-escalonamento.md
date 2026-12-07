@@ -1,0 +1,2 @@
+# LAB05 — Escalonamento
+Abra src/simulador-escalonamento/index.html. Use P1=5, P2=3, P3=1, chegadas em zero. Calcule manualmente o diagrama de FCFS, SJF e RR com quantum 2. Confira as métricas com o simulador. Altere as chegadas para 0, 2 e 4; compare SJF e SRTF. Registre diagramas, médias e uma explicação da preempção. Em prioridade, o menor número indica a maior prioridade. Não confunda este modelo com o escalonador real do Linux.

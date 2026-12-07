@@ -1,0 +1,2 @@
+# Semana 03 — Sistemas Operacionais
+14/12: Aula 07 — gerenciamento de memória; 15/12: Aula 08 — administração, segurança e diagnóstico; 16/12: avaliação final. EX07 e EX08 com entrega até 17/12. As atividades e laboratórios destas duas aulas foram acrescentados nesta revisão, com base nas apresentações atualizadas. Consulte o portal e os roteiros Linux/Windows. Provas e resoluções permanecem reservadas ao professor.
