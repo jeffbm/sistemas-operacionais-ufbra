@@ -1,0 +1,29 @@
+UFBRA | Sistemas Operacionais | Aulas 01 a 04
+Demonstrações guiadas para iniciantes. Conceito → comando → execução → interpretação → pergunta.
+
+Ubuntu/Kali: abra o terminal na pasta extraída e execute bash demo_aula01.sh (ou 02, 03, 04).
+Opcional: chmod +x *.sh; ./demo_aula01.sh.
+Modo sem pausas para teste: AUTO=1 bash demo_aula01.sh.
+Ferramentas usuais: bash, coreutils, procps, util-linux. Não é necessário instalar Python ou Java.
+Windows 10/11: mantenha BAT e PS1 juntos. Execute .\demo_aula01_windows.bat no PowerShell ou CMD.
+O BAT inicia PowerShell 5.1 com política Bypass apenas no processo filho; não altera a política persistente.
+Confira o código antes de executar. Políticas de grupo podem impedir a execução.
+Alternativa: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\demo_aula01_windows.ps1
+Modo sem pausas: acrescente -Auto ao comando PowerShell.
+
+Aula 01: SO, kernel, shell, processos e serviços.
+Aula 02: CPU, RAM, disco, dispositivos, modelo DMA e carga limitada.
+Aula 03: virtualização, volumes, caminhos, arquivos e permissões (ACL no Windows).
+Aula 04: PID/PPID, espera, estados, encerramento, modelo de troca de contexto.
+
+Segurança: sem sudo, sem alteração de contas, serviços, partições ou discos. As aulas 03 e 04 criam apenas arquivos temporários e processos próprios. Os processos têm limite natural de duração. Não use a saída real com dados identificáveis em publicações. As saídas variam conforme a máquina. Modelos de DMA e contexto são ilustrativos.
+Sugestão: 15–25 min por aula, conforme perguntas. Não substitui os slides. Windows não foi executado no ambiente de criação; teste antes da aula.
+
+Versão didática: conceito -> comando -> observação -> interpretação.
+Extraia todos os arquivos na mesma pasta. Não execute diretamente de dentro do ZIP.
+Ubuntu: bash demo_aula05.sh (ou 06, 07, 08). Python 3 e ferramentas usuais do Ubuntu; aula 06 exige JDK 11+; complemento C exige GCC com OpenMP.
+Windows: execute demo_aula05_windows.bat (ou 06, 07, 08). Mantenha os PS1 ao lado dos BAT; aula 06 exige JDK 11+ e DemoThreads.java. O BAT usa política Bypass apenas no processo PowerShell iniciado; use somente arquivos confiáveis e respeite políticas institucionais.
+Os resultados reais variam conforme o computador; as simulações usam dados fictícios fixos. Pressione ENTER para avançar. Na aula 05 as cargas possuem limite de duração, portanto não prolongue pausas durante a medição; se expirarem, execute novamente.
+Não são necessárias alterações permanentes no sistema. A aula 08 apenas consulta serviços e logs e usa arquivos temporários. Evite compartilhar informações locais sensíveis.
+Testes: Bash 05–08 e Java no Linux; complemento C testado quando selecionado. Windows não executado neste ambiente. Consultas systemd dependem de uma VM Ubuntu com systemd ativo.
+
