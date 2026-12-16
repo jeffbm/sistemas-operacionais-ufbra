@@ -26,4 +26,10 @@ Windows: execute demo_aula05_windows.bat (ou 06, 07, 08). Mantenha os PS1 ao lad
 Os resultados reais variam conforme o computador; as simulações usam dados fictícios fixos. Pressione ENTER para avançar. Na aula 05 as cargas possuem limite de duração, portanto não prolongue pausas durante a medição; se expirarem, execute novamente.
 Não são necessárias alterações permanentes no sistema. A aula 08 apenas consulta serviços e logs e usa arquivos temporários. Evite compartilhar informações locais sensíveis.
 Testes: Bash 05–08 e Java no Linux; complemento C testado quando selecionado. Windows não executado neste ambiente. Consultas systemd dependem de uma VM Ubuntu com systemd ativo.
-
+UFBRA — Revisão final 16/12/2026
+Windows: mantenha BAT e PS1 juntos; execute .\revisao_so_windows.bat
+Ubuntu: bash revisao_so.sh
+Menu: 1 a 8 ou T (todas), 0 (sair). ENTER avança.
+Sugestão: 35–45 min com explicações; selecione 5–8 se o tempo for curto.
+Sem administrador; consultas podem variar conforme ambiente. Simulações identificadas no texto.
+Não inclui enunciados da prova final.
